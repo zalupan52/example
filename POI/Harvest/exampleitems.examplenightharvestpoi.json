@@ -1,0 +1,14 @@
+{
+	"location": {
+		"x": 354.0,
+		"y": 0.0,
+		"z": -289.0
+	},
+	"harvestableParticlePrefab": "MinecraftSalmonParticles",
+	"items": [],
+	"nightItems": [ "exampleitems.mcsalmon" ],
+	"startStock": 3,
+	"maxStock": 5,
+	"doesRestock": true,
+	"usesTimeSpecificStock": true
+}
